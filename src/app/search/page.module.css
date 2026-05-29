@@ -1,0 +1,151 @@
+.searchPage {
+  background-color: var(--bg-color);
+  min-height: 100vh;
+}
+
+.layout {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem 1.5rem;
+}
+
+/* Sidebar Filters */
+.sidebar {
+  width: 300px;
+  flex-shrink: 0;
+}
+
+.filterBox {
+  background-color: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 100px; /* Below navbar */
+}
+
+.filterTitle {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.filterGroup {
+  margin-bottom: 1.5rem;
+}
+
+.filterGroup label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: var(--text-main);
+}
+
+.input, .select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.input:focus, .select:focus {
+  border-color: var(--primary);
+}
+
+.checkboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.checkboxes label {
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  margin-bottom: 0;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.outlineBtn {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-color);
+  border-radius: 20px;
+  color: var(--text-main);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.outlineBtn:hover {
+  background-color: var(--surface);
+}
+
+.activeBtn {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--primary);
+  background-color: rgba(211, 47, 47, 0.1);
+  border-radius: 20px;
+  color: var(--primary);
+  cursor: pointer;
+}
+
+.applyBtn {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+/* Results Area */
+.resultsArea {
+  flex-grow: 1;
+}
+
+.resultsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.resultsCount {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.sortBox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sortBox .select {
+  padding: 0.4rem 1rem;
+}
+
+.propertyGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+  }
+  .filterBox {
+    position: static;
+  }
+}
